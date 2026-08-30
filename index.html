@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Life Assembly Church | The Church of Stars</title>
+<meta name="description" content="New Life Assembly Church — a Christ-centered church community. Join us for worship, prayer, Bible teaching and fellowship.">
+<meta name="theme-color" content="#0b1020">
+<style>
+:root{--navy:#0b1020;--navy2:#121a31;--gold:#d7ae52;--gold2:#f0cf7a;--white:#f7f7f5;--muted:#b8bfd0;--card:#151d35;--line:rgba(255,255,255,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--navy);color:var(--white);line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(11,16,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.04em}.brand small{display:block;color:var(--gold2);font-size:10px;letter-spacing:.22em}.links{display:flex;gap:25px;font-size:14px;color:#e6e8ef}.links a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px}
+.hero{min-height:760px;padding:160px 0 100px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 20%,#27365f 0,#121a31 32%,#0b1020 72%)}
+.hero:before{content:"✦  ✦  ✦  ✦  ✦  ✦  ✦";position:absolute;top:110px;left:0;right:0;color:rgba(240,207,122,.35);font-size:24px;letter-spacing:35px}.hero h1{font-size:clamp(46px,8vw,92px);line-height:1;margin:20px 0 15px;letter-spacing:-.04em}.gold{color:var(--gold2)}.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:13px}.hero p{max-width:700px;margin:0 auto 30px;color:var(--muted);font-size:19px}.buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.btn{padding:13px 21px;border-radius:999px;font-weight:800;border:1px solid var(--gold);background:var(--gold);color:#101426}.btn.alt{background:transparent;color:white;border-color:var(--line)}.btn:hover{transform:translateY(-2px)}
+section{padding:90px 0}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:38px;margin:8px 0}.section-head p{color:var(--muted);max-width:680px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(145deg,var(--card),#10172a);border:1px solid var(--line);border-radius:18px;padding:27px}.icon{font-size:30px;color:var(--gold2)}.card h3{margin:10px 0 7px}.card p{color:var(--muted);margin:0}
+.about{background:#0d1427}.split{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.split h2{font-size:42px;line-height:1.1}.verse{border-left:3px solid var(--gold);padding:18px 22px;background:rgba(215,174,82,.07);border-radius:0 12px 12px 0;margin-top:24px}.verse b{color:var(--gold2)}
+.service{background:linear-gradient(135deg,#161f38,#0d1325)}.service-box{display:flex;align-items:center;justify-content:space-between;gap:25px;background:var(--card);border:1px solid var(--line);padding:30px;border-radius:18px}.service-box h3{font-size:25px;margin:0}.service-box p{color:var(--muted);margin:4px 0}
+.event-date{font-size:13px;color:var(--gold2);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.pastor{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.portrait{min-height:360px;border-radius:22px;border:1px solid var(--line);display:grid;place-items:center;background:radial-gradient(circle,#2b3c6a,#121a31);font-size:76px}.portrait span{font-size:16px;color:var(--muted);display:block;text-align:center;margin-top:10px}
+.form{max-width:760px;margin:auto;background:var(--card);padding:30px;border:1px solid var(--line);border-radius:18px}.row{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:13px;color:#dfe2ea;display:block;margin:10px 0 6px}input,textarea{width:100%;padding:13px 14px;background:#0c1324;border:1px solid var(--line);border-radius:10px;color:white;font:inherit}textarea{min-height:130px;resize:vertical}
+footer{padding:45px 0;border-top:1px solid var(--line);color:var(--muted)}.footer-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.social{display:flex;gap:15px;color:var(--gold2)}
+@media(max-width:800px){.links{display:none}.menu{display:block}.links.open{display:flex;position:absolute;top:74px;left:0;right:0;background:#0b1020;padding:20px;flex-direction:column}.grid,.split,.pastor{grid-template-columns:1fr}.hero{min-height:700px}.service-box{flex-direction:column;align-items:flex-start}.row{grid-template-columns:1fr}.portrait{min-height:260px}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="brand" href="#home">NEW LIFE ASSEMBLY CHURCH<small>THE CHURCH OF STARS</small></a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#events">Events</a><a href="#pastor">Pastor</a><a href="#prayer">Prayer</a><a href="#contact">Contact</a>
+</div></nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="container">
+<div class="eyebrow">New Life • Faith • Hope • Christ</div>
+<h1>New Life<br><span class="gold">Assembly Church</span></h1>
+<p>A Christ-centered community growing together through worship, prayer, the Word of God and fellowship.</p>
+<div class="buttons"><a class="btn" href="#services">Join Us</a><a class="btn alt" href="#prayer">Request Prayer</a></div>
+</div></section>
+
+<section id="about" class="about"><div class="container split">
+<div><div class="eyebrow">Welcome Home</div><h2>A place to <span class="gold">know Christ</span>, grow in faith and serve.</h2><p>New Life Assembly Church exists to glorify Jesus Christ, proclaim the Gospel, build believers through God's Word, and reach people with the love of Christ.</p><div class="verse"><b>“Therefore if anyone is in Christ, he is a new creation.”</b><br>2 Corinthians 5:17</div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr"><div class="card"><div class="icon">✝</div><h3>Christ</h3><p>Jesus is at the center of our faith and worship.</p></div><div class="card"><div class="icon">📖</div><h3>The Word</h3><p>We learn and live by the truth of Scripture.</p></div><div class="card"><div class="icon">🙏</div><h3>Prayer</h3><p>We seek God together in prayer and intercession.</p></div><div class="card"><div class="icon">♥</div><h3>Community</h3><p>We encourage, serve and care for one another.</p></div></div>
+</div></section>
+
+<section id="services"><div class="container"><div class="section-head"><div class="eyebrow">Come Worship With Us</div><h2>Weekly Services</h2><p>Everyone is welcome. Please update the times below if your current schedule changes.</p></div>
+<div class="service-box"><div><div class="icon">☀</div><h3>Sunday Worship Service</h3><p>Worship • Word of God • Prayer • Fellowship</p></div><div><strong class="gold">10:00 AM onwards</strong><br><span style="color:var(--muted)">New Life Assembly Church</span></div><a class="btn" href="#contact">Get Directions</a></div>
+</div></section>
+
+<section id="events" class="about"><div class="container"><div class="section-head"><div class="eyebrow">Church Life</div><h2>Upcoming Events</h2><p>Add your latest church programs here.</p></div>
+<div class="grid"><div class="card"><div class="event-date">Upcoming</div><h3>Sunday Service</h3><p>Join us for worship, biblical teaching and prayer.</p></div><div class="card"><div class="event-date">Coming Soon</div><h3>Prayer & Worship</h3><p>Watch this space for the next special prayer and worship gathering.</p></div><div class="card"><div class="event-date">Coming Soon</div><h3>Special Church Events</h3><p>Conferences, outreach, youth activities and family gatherings.</p></div></div>
+</div></section>
+
+<section id="pastor"><div class="container pastor"><div class="portrait">✦<span>Pastor profile photo can be added here</span></div><div><div class="eyebrow">Our Pastor</div><h2>Rev. Samuel Sundarraj</h2><p>Welcome to New Life Assembly Church. Our desire is to see people encounter Jesus Christ, grow in God's Word, live by faith and become a blessing to others.</p><div class="verse"><b>“Go therefore and make disciples of all the nations...”</b><br>Matthew 28:19</div></div></div></section>
+
+<section id="prayer" class="about"><div class="container"><div class="section-head"><div class="eyebrow">We Would Love To Pray With You</div><h2>Prayer Request</h2><p>Share your prayer need. This demo form opens your email app; replace the email address in the code with your church email before publishing.</p></div>
+<form class="form" action="mailto:YOUR-CHURCH-EMAIL@example.com" method="post" enctype="text/plain"><div class="row"><div><label>Name</label><input name="Name" required></div><div><label>Email / Phone</label><input name="Contact"></div></div><label>Prayer Request</label><textarea name="Prayer Request" required></textarea><br><button class="btn" type="submit">Send Prayer Request</button></form></div></section>
+
+<section id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Visit Us</div><h2>Contact New Life Assembly Church</h2><p>191, 3rd Floor, Behind D.P.S School, Near Dwarka Garden, Sector 03, New Delhi – 110076</p></div>
+<div class="grid"><div class="card"><div class="icon">📍</div><h3>Church Address</h3><p>191, 3rd Floor, Behind D.P.S School, Near Dwarka Garden, Sector 03, New Delhi – 110076</p></div><div class="card"><div class="icon">▶</div><h3>YouTube</h3><p>Share sermons and church messages with the community.</p><br><a class="btn" href="https://www.youtube.com/" target="_blank">Open YouTube</a></div><div class="card"><div class="icon">◎</div><h3>Instagram</h3><p>Share announcements, events and church moments.</p><br><a class="btn" href="https://www.instagram.com/" target="_blank">Open Instagram</a></div></div>
+</div></section>
+</main>
+
+<footer><div class="container footer-grid"><div><strong>NEW LIFE ASSEMBLY CHURCH</strong><br><span>THE CHURCH OF STARS</span></div><div>© <span id="year"></span> New Life Assembly Church. All rights reserved.</div><div class="social"><a href="#home">Facebook</a><a href="#home">YouTube</a><a href="#home">Instagram</a></div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
